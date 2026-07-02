@@ -5,7 +5,14 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/) and this p
 
 ---
 
-## [5.0.0](https://github.com/FortAwesome/angular-fontawesome/releases/tag/5.0.0) (TBD)
+## [5.1.0](https://github.com/FortAwesome/angular-fontawesome/releases/tag/5.1.0) (2026-07-02)
+
+### Added
+
+* Support for [CSP_NONCE](https://angular.dev/api/core/CSP_NONCE).
+
+## [5.0.0](https://github.com/FortAwesome/angular-fontawesome/releases/tag/5.0.0) (2026-05-06)
+
 
 ### Added
 
