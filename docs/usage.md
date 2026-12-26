@@ -52,6 +52,7 @@ Take your icons to the next level with these advanced features.
 ## Guides
 Guides on specific topics or use cases.
 
+* [Accessible icons](./guide/accessibility.md)
 * [Testing](./guide/testing.md)
 * [Custom icons](./guide/custom-icons.md)
 * [Storybook](./guide/storybook.md)
